@@ -3,7 +3,7 @@
 ## Visão Geral da Empresa
 - **Nome Comercial**: Volante Express
 - **Atuação Principal**: Revestimento artesanal de volantes automotivos em couro sintético
-- **Região**: Minas Gerais, Brasil (Sede em Belo Horizonte, com presença em 26 municípios)
+- **Região**: Minas Gerais, Brasil (Sede em Belo Horizonte, com presença em 28 municípios)
 - **Website Oficial**: https://volanteexpress.com.br
 - **Canal Oficial de Atendimento e Agendamento**: WhatsApp (31) 99629-4103
 - **Link Direto WhatsApp**: https://wa.me/5531996294103
@@ -28,9 +28,7 @@ Atendemos 28 cidades em Minas Gerais:
 - [Pedro Leopoldo](https://volanteexpress.com.br/revestimento-de-volante-pedro-leopoldo): 2x por mês em ponto credenciado (Estacionamento do Mart Minas)
 - [Matozinhos](https://volanteexpress.com.br/revestimento-de-volante-matozinhos): 2x por mês em ponto credenciado (Estacionamento do Mineirão Atacarejo)
 - [Lagoa Santa](https://volanteexpress.com.br/revestimento-de-volante-lagoa-santa): 2x por mês em ponto credenciado (Estacionamento do Supermercados BH (Vila Santa Helena/Vila Maria) - R. Pinto Alves, 2390)
-- [Paraopeba](https://volanteexpress.com.br/revestimento-de-volante-paraopeba): 2x por mês em ponto credenciado (Estacionamento do Supermercado Super Sô - Av. Paraná, 233)
 - [Vespasiano](https://volanteexpress.com.br/revestimento-de-volante-vespasiano): 2x por mês em ponto credenciado (Estacionamento do Apoio Mineiro - R. São Paulo, 55 - Celvia)
-- [Curvelo](https://volanteexpress.com.br/revestimento-de-volante-curvelo): 2x por mês em ponto credenciado (Estacionamento do Supermercados BH Atacarejo (antigo Bretas))
 - [Divinópolis](https://volanteexpress.com.br/revestimento-de-volante-divinopolis): Semanalmente aos sábados (Estacionamento da Rodoviária de Divinópolis)
 - [Itaúna](https://volanteexpress.com.br/revestimento-de-volante-itauna): 2x por mês em ponto credenciado (Estacionamento da Rodoviária de Itaúna)
 - [Pará de Minas](https://volanteexpress.com.br/revestimento-de-volante-para-de-minas): 2x por mês em ponto credenciado (Praça Frei Concórdio (estacionamento em frente ao Fernando Otávio))
@@ -46,6 +44,8 @@ Atendemos 28 cidades em Minas Gerais:
 - [Itapecerica](https://volanteexpress.com.br/revestimento-de-volante-itapecerica): 2x por mês em ponto credenciado (Praça da Igreja Matriz de São Bento)
 - [Carmo da Mata](https://volanteexpress.com.br/revestimento-de-volante-carmo-da-mata): 2x por mês em ponto credenciado (Praça da Rodoviária - Praça Presidente Vargas)
 - [Conselheiro Lafaiete](https://volanteexpress.com.br/revestimento-de-volante-conselheiro-lafaiete): 2x por mês em ponto credenciado (Praça da Bandeira)
+- [Ibirité](https://volanteexpress.com.br/revestimento-de-volante-ibirite): 2x por mês em ponto credenciado (Estacionamento do Mart Minas - Rod. Renato Brandão Azeredo, 780 - Piratininga)
+- [Sarzedo](https://volanteexpress.com.br/revestimento-de-volante-sarzedo): 2x por mês em ponto credenciado (Estacionamento do Mineirão Atacarejo - Av. Juscelino Dias Magalhães, 110 - Brasília)
 
 ## Tabela de Preços e Formas de Pagamento
 - **Carros Pequenos / Passeio / SUVs / Pickups / Vans**:
@@ -55,10 +55,9 @@ Atendemos 28 cidades em Minas Gerais:
   - R$ 180,00 à vista no PIX ou Dinheiro
   - R$ 190,00 no Cartão de Crédito (parcelado em até 2x)
 
-## Cobertura Geográfica Completa (26 Cidades em MG)
-- **Grande Belo Horizonte (6 cidades)**: Belo Horizonte, Contagem, Betim, Nova Lima, Santa Luzia, Sabará.
-- **Central e Vetor Norte (7 cidades)**: Sete Lagoas, Pedro Leopoldo, Matozinhos, Lagoa Santa, Paraopeba, Vespasiano, Curvelo.
-- **Centro-Oeste (13 cidades)**: Divinópolis, Itaúna, Pará de Minas, Nova Serrana, Bom Despacho, Formiga, Cláudio, Lagoa da Prata, Santo Antônio do Monte, Pitangui, Carmo do Cajuru, Oliveira, Itapecerica.
+## Cobertura Geográfica Completa (28 Cidades em MG)
+- **Grande Belo Horizonte (14 cidades)**: Belo Horizonte, Contagem, Nova Lima, Santa Luzia, Betim, Sabará, Sete Lagoas, Pedro Leopoldo, Matozinhos, Lagoa Santa, Vespasiano, Conselheiro Lafaiete, Ibirité, Sarzedo.
+- **Centro-Oeste (14 cidades)**: Divinópolis, Itaúna, Pará de Minas, Nova Serrana, Bom Despacho, Formiga, Cláudio, Lagoa da Prata, Santo Antônio do Monte, Pitangui, Carmo do Cajuru, Oliveira, Itapecerica, Carmo da Mata.
 
 ## Processo de Atendimento
 1. Agendamento prévio via WhatsApp informando modelo do carro e cidade desejada.

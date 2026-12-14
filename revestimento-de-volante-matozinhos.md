@@ -41,7 +41,7 @@ Para consultar as datas disponíveis e reservar o seu horário em Matozinhos:
 - [Revestimento de Volante em Sete Lagoas](https://volanteexpress.com.br/revestimento-de-volante-sete-lagoas) — 2x por mês em ponto credenciado (Goiano Lava Jato (em frente à Faculdade Promove))
 - [Revestimento de Volante em Lagoa Santa](https://volanteexpress.com.br/revestimento-de-volante-lagoa-santa) — 2x por mês em ponto credenciado (Estacionamento do Supermercados BH (Vila Santa Helena/Vila Maria))
 - [Revestimento de Volante em Vespasiano](https://volanteexpress.com.br/revestimento-de-volante-vespasiano) — 2x por mês em ponto credenciado (Estacionamento do Apoio Mineiro)
-- [Revestimento de Volante em Paraopeba](https://volanteexpress.com.br/revestimento-de-volante-paraopeba) — 2x por mês em ponto credenciado (Estacionamento do Supermercado Super Sô)
+- [Revestimento de Volante em Belo Horizonte](https://volanteexpress.com.br/revestimento-de-volante-belo-horizonte) — Atendimento diário na sede e sob agendamento (Arredores do Supernosso Cidade Nova)
 
 ---
 

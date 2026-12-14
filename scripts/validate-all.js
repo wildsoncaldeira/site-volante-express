@@ -8,8 +8,8 @@ console.log('=== INICIANDO VALIDAÇÃO COMPLETA ===\n');
 
 let errors = 0;
 
-// 1. Verificar se as 28 cidades têm .html e .md e canonicals corretos
-console.log('1. Verificando páginas HTML e MD das 28 cidades...');
+// 1. Verificar se todas as cidades têm .html e .md e canonicals corretos
+console.log(`1. Verificando páginas HTML e MD das ${cidades.length} cidades...`);
 const titles = new Set();
 const h1s = new Set();
 
@@ -96,7 +96,7 @@ cidades.forEach(c => {
   });
 });
 
-console.log(`- 28 páginas validadas. Titles únicos: ${titles.size}. H1s únicos: ${h1s.size}.`);
+console.log(`- ${cidades.length} páginas validadas. Titles únicos: ${titles.size}. H1s únicos: ${h1s.size}.`);
 
 // 2. Verificar sitemap.xml
 console.log('\n2. Verificando sitemap.xml...');
@@ -128,7 +128,7 @@ cidades.forEach(c => {
     errors++;
   }
 });
-console.log(`- Links para cidades em index.html: ${indexCityLinks} de 28`);
+console.log(`- Links para cidades em index.html: ${indexCityLinks} de ${cidades.length}`);
 
 // 4. Verificar se há links internos quebrados em todas as páginas HTML
 console.log('\n4. Verificando links internos em todos os HTMLs...');

@@ -40,9 +40,9 @@ Para consultar as datas disponíveis e reservar o seu horário em Sete Lagoas:
 ## 🗺️ Cidades Vizinhas Atendidas
 - [Revestimento de Volante em Matozinhos](https://volanteexpress.com.br/revestimento-de-volante-matozinhos) — 2x por mês em ponto credenciado (Estacionamento do Mineirão Atacarejo)
 - [Revestimento de Volante em Pedro Leopoldo](https://volanteexpress.com.br/revestimento-de-volante-pedro-leopoldo) — 2x por mês em ponto credenciado (Estacionamento do Mart Minas)
-- [Revestimento de Volante em Paraopeba](https://volanteexpress.com.br/revestimento-de-volante-paraopeba) — 2x por mês em ponto credenciado (Estacionamento do Supermercado Super Sô)
-- [Revestimento de Volante em Curvelo](https://volanteexpress.com.br/revestimento-de-volante-curvelo) — 2x por mês em ponto credenciado (Estacionamento do Supermercados BH Atacarejo (antigo Bretas))
 - [Revestimento de Volante em Lagoa Santa](https://volanteexpress.com.br/revestimento-de-volante-lagoa-santa) — 2x por mês em ponto credenciado (Estacionamento do Supermercados BH (Vila Santa Helena/Vila Maria))
+- [Revestimento de Volante em Vespasiano](https://volanteexpress.com.br/revestimento-de-volante-vespasiano) — 2x por mês em ponto credenciado (Estacionamento do Apoio Mineiro)
+- [Revestimento de Volante em Belo Horizonte](https://volanteexpress.com.br/revestimento-de-volante-belo-horizonte) — Atendimento diário na sede e sob agendamento (Arredores do Supernosso Cidade Nova)
 
 ---
 

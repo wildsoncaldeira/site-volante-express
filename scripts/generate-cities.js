@@ -21,10 +21,9 @@ const cidades = JSON.parse(fs.readFileSync(cidadesPath, 'utf8'));
 const totalCidades = cidades.length;
 const outrasCidadesCount = totalCidades - 1;
 
-// Agrupamento por região (3 regiões oficiais)
+// Agrupamento por região (2 regiões oficiais)
 const regioes = {
   'Grande BH': cidades.filter(c => c.regiao === 'Grande BH'),
-  'Central e Vetor Norte': cidades.filter(c => c.regiao === 'Central e Vetor Norte'),
   'Centro-Oeste': cidades.filter(c => c.regiao === 'Centro-Oeste')
 };
 
@@ -156,31 +155,62 @@ function generateCityHtml(cidade, index) {
 
   // Outras cidades da mesma regional para a lateral do mapa
   const cidadesDaMesmaRegiao = (regioes[cidade.regiao] || []).filter(c => c.slug !== cidade.slug);
-  const corRegiao = cidade.regiao === 'Grande BH' ? '#e8c430' : (cidade.regiao === 'Central e Vetor Norte' ? '#60a5fa' : '#93c5fd');
+  const corRegiao = cidade.regiao === 'Grande BH' ? '#e8c430' : '#93c5fd';
   const outrasCidadesRegiaoHtml = cidadesDaMesmaRegiao.map(c => `
             <a href="/revestimento-de-volante-${c.slug}" class="cidade-tag" data-cidade="${c.nome}" data-cor="${corRegiao}" data-text="#0a1628" title="Ver atendimento em ${c.nome}">${c.nome}</a>`).join('');
 
-  // Footer - links das 28 cidades em 3 regiões
+  // Footer - 3 colunas unificadas (Grande BH + Em breve; Centro-Oeste; Pouso Alegre e Região Em breve)
+  const grandeBhFooterCidades = regioes['Grande BH'];
+  const grandeBhEmBreve = [
+    'Brumadinho',
+    'Mateus Leme',
+    'Juatuba',
+    'Rio Acima',
+    'Raposos',
+    'Caeté',
+    'Itabirito'
+  ];
+  const pousoAlegreEmBreve = [
+    'Pouso Alegre',
+    'Congonhal',
+    'Cachoeira de Minas',
+    'Borda da Mata',
+    'Santa Rita do Sapucaí',
+    'Conceição dos Ouros',
+    'Estiva',
+    'Bom Repouso',
+    'Paraisópolis',
+    'Brazópolis',
+    'Cambuí',
+    'Ouro Fino',
+    'Bueno Brandão',
+    'Pedralva',
+    'Poço Fundo',
+    'São Gonçalo do Sapucaí',
+    'Itajubá'
+  ];
+
   const footerCidadesHtml = `
     <div class="footer-cidades-block">
-      <h3>Atendimento Volante Express em ${totalCidades} Cidades de Minas Gerais</h3>
+      <h3>Atendimento Volante Express em Minas Gerais</h3>
       <div class="footer-regioes-grid">
         <div class="footer-regiao-col">
           <h4>Grande Belo Horizonte</h4>
           <ul>
-            ${regioes['Grande BH'].map(c => `<li><a href="/revestimento-de-volante-${c.slug}">${c.nome}</a></li>`).join('')}
-          </ul>
-        </div>
-        <div class="footer-regiao-col">
-          <h4>Central e Vetor Norte</h4>
-          <ul>
-            ${regioes['Central e Vetor Norte'].map(c => `<li><a href="/revestimento-de-volante-${c.slug}">${c.nome}</a></li>`).join('')}
+            ${grandeBhFooterCidades.map(c => `<li><a href="/revestimento-de-volante-${c.slug}">${c.nome}</a></li>`).join('')}
+            ${grandeBhEmBreve.map(nome => `<li class="footer-cidade-breve">${nome} <span class="footer-breve-badge">Em breve</span></li>`).join('')}
           </ul>
         </div>
         <div class="footer-regiao-col">
           <h4>Centro-Oeste</h4>
           <ul>
             ${regioes['Centro-Oeste'].map(c => `<li><a href="/revestimento-de-volante-${c.slug}">${c.nome}</a></li>`).join('')}
+          </ul>
+        </div>
+        <div class="footer-regiao-col">
+          <h4>Pouso Alegre e Região</h4>
+          <ul>
+            ${pousoAlegreEmBreve.map(nome => `<li class="footer-cidade-breve">${nome} <span class="footer-breve-badge">Em breve</span></li>`).join('')}
           </ul>
         </div>
       </div>
@@ -295,7 +325,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-<link rel="stylesheet" href="/css/style.css?v=3.0">
+<link rel="stylesheet" href="/css/style.css?v=3.2">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
 /* Estilos críticos inline para garantir renderização perfeita mesmo com cache */
@@ -717,8 +747,7 @@ ${vizinhasHtml ? `
         <div id="mapa-cobertura"></div>
         <div class="mapa-leg">
           <div class="mapa-leg-item"><div class="mapa-leg-dot" style="background:var(--accent)"></div> Grande BH</div>
-          <div class="mapa-leg-item"><div class="mapa-leg-dot" style="background:var(--blue-400)"></div> Central e Vetor Norte</div>
-          <div class="mapa-leg-item"><div class="mapa-leg-dot" style="background:#93c5fd"></div> Centro-Oeste</div>
+          <div class="mapa-leg-item"><div class="mapa-leg-dot" style="background:#93c5fd"></div> Divinópolis — Centro-Oeste</div>
         </div>
       </div>
     </div>
@@ -790,7 +819,7 @@ ${vizinhasHtml ? `
 <script>
 window.__CURRENT_CITY__ = "${cidade.nome}";
 </script>
-<script src="/js/main.js?v=3.2"></script>
+<script src="/js/main.js?v=3.4"></script>
 </body>
 </html>`;
 }
@@ -889,10 +918,14 @@ sitemapXml += '</urlset>\n';
 fs.writeFileSync(path.join(rootDir, 'sitemap.xml'), sitemapXml, 'utf8');
 console.log(`Atualizado: sitemap.xml com ${mainPages.length + totalCidades} URLs limpas e lastmod dinâmico.`);
 
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
 // 3. Atualiza llms.txt e llms-full.txt com a lista completa de cidades e pontos
 function updateLlmsTxt() {
   const llmsPath = path.join(rootDir, 'llms.txt');
-  let content = fs.readFileSync(llmsPath, 'utf8');
+  let content = fs.readFileSync(llmsPath, 'utf8').replace(/\r\n/g, '\n');
 
   const cityListMd = cidades.map(c => `- [${c.nome}](https://volanteexpress.com.br/revestimento-de-volante-${c.slug}): ${c.frequencia} (${c.ponto_apoio ? c.ponto_apoio : 'ponto credenciado'}${c.endereco ? ' - ' + c.endereco : ''})`).join('\n');
 
@@ -900,16 +933,16 @@ function updateLlmsTxt() {
   const newCoverageSection = `${coverageHeader}\nVolante Express operates in ${totalCidades} cities in Minas Gerais:\n${cityListMd}\n`;
 
   if (content.includes(coverageHeader)) {
-    content = content.replace(new RegExp(`${coverageHeader}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
+    content = content.replace(new RegExp(`${escapeRegExp(coverageHeader)}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
   } else {
     // Insere antes de Key Facts
     content = content.replace('## Key Facts & Specifications', `${newCoverageSection}\n## Key Facts & Specifications`);
   }
 
   // Atualiza menções de contagem
-  content = content.replace(/26 cidades/g, `${totalCidades} cidades`);
-  content = content.replace(/mais de 25 cidades/g, `mais de ${outrasCidadesCount} cidades`);
-  content = content.replace(/\+25 cidades/g, `+${outrasCidadesCount} cidades`);
+  content = content.replace(/\b\d+ cidades/g, `${totalCidades} cidades`);
+  content = content.replace(/mais de \d+ cidades/g, `mais de ${outrasCidadesCount} cidades`);
+  content = content.replace(/\+\d+ cidades/g, `+${outrasCidadesCount} cidades`);
 
   fs.writeFileSync(llmsPath, content, 'utf8');
   console.log('Atualizado: llms.txt com lista de cidades.');
@@ -917,7 +950,7 @@ function updateLlmsTxt() {
 
 function updateLlmsFullTxt() {
   const llmsFullPath = path.join(rootDir, 'llms-full.txt');
-  let content = fs.readFileSync(llmsFullPath, 'utf8');
+  let content = fs.readFileSync(llmsFullPath, 'utf8').replace(/\r\n/g, '\n');
 
   const cityListMd = cidades.map(c => `- [${c.nome}](https://volanteexpress.com.br/revestimento-de-volante-${c.slug}): ${c.frequencia} (${c.ponto_apoio ? c.ponto_apoio : 'ponto credenciado'}${c.endereco ? ' - ' + c.endereco : ''})`).join('\n');
 
@@ -925,14 +958,24 @@ function updateLlmsFullTxt() {
   const newCoverageSection = `${coverageHeader}\nAtendemos ${totalCidades} cidades em Minas Gerais:\n${cityListMd}\n`;
 
   if (content.includes(coverageHeader)) {
-    content = content.replace(new RegExp(`${coverageHeader}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
+    content = content.replace(new RegExp(`${escapeRegExp(coverageHeader)}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
   } else {
     content = content.replace('## Tabela de Preços e Formas de Pagamento', `${newCoverageSection}\n## Tabela de Preços e Formas de Pagamento`);
   }
 
-  content = content.replace(/26 cidades/g, `${totalCidades} cidades`);
-  content = content.replace(/mais de 25 cidades/g, `mais de ${outrasCidadesCount} cidades`);
-  content = content.replace(/\+25 cidades/g, `+${outrasCidadesCount} cidades`);
+  const regioesSummaryHeader = '## Cobertura Geográfica Completa';
+  const regioesSummaryText = [
+    `${regioesSummaryHeader} (${totalCidades} Cidades em MG)`,
+    `- **Grande Belo Horizonte (${regioes['Grande BH'].length} cidades)**: ${regioes['Grande BH'].map(c => c.nome).join(', ')}.`,
+    `- **Centro-Oeste (${regioes['Centro-Oeste'].length} cidades)**: ${regioes['Centro-Oeste'].map(c => c.nome).join(', ')}.`
+  ].join('\n') + '\n';
+  if (content.includes(regioesSummaryHeader)) {
+    content = content.replace(new RegExp(`${escapeRegExp(regioesSummaryHeader)}[\\s\\S]*?(?=\\n## |$)`), regioesSummaryText);
+  }
+
+  content = content.replace(/com presença em \d+ municípios/g, `com presença em ${totalCidades} municípios`);
+  content = content.replace(/mais de \d+ cidades/g, `mais de ${outrasCidadesCount} cidades`);
+  content = content.replace(/\+\d+ cidades/g, `+${outrasCidadesCount} cidades`);
 
   fs.writeFileSync(llmsFullPath, content, 'utf8');
   console.log('Atualizado: llms-full.txt com diretório de cidades.');
@@ -940,21 +983,19 @@ function updateLlmsFullTxt() {
 
 function updateIndexMd() {
   const indexMdPath = path.join(rootDir, 'index.md');
-  let content = fs.readFileSync(indexMdPath, 'utf8');
+  let content = fs.readFileSync(indexMdPath, 'utf8').replace(/\r\n/g, '\n');
 
   const regioesTexto = [
     `- **Grande Belo Horizonte (${regioes['Grande BH'].length} cidades)**: ${regioes['Grande BH'].map(c => `[${c.nome}](https://volanteexpress.com.br/revestimento-de-volante-${c.slug})`).join(', ')}.`,
-    `- **Central e Vetor Norte (${regioes['Central e Vetor Norte'].length} cidades)**: ${regioes['Central e Vetor Norte'].map(c => `[${c.nome}](https://volanteexpress.com.br/revestimento-de-volante-${c.slug})`).join(', ')}.`,
     `- **Centro-Oeste (${regioes['Centro-Oeste'].length} cidades)**: ${regioes['Centro-Oeste'].map(c => `[${c.nome}](https://volanteexpress.com.br/revestimento-de-volante-${c.slug})`).join(', ')}.`
   ].join('\n');
 
   const coverageHeader = '## 📍 Cobertura Regional';
   const newCoverageSection = `${coverageHeader} (${totalCidades} Cidades em MG)\n${regioesTexto}\n`;
 
-  content = content.replace(new RegExp(`${coverageHeader}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
-  content = content.replace(/26 cidades/g, `${totalCidades} cidades`);
-  content = content.replace(/mais de 25 cidades/g, `mais de ${outrasCidadesCount} cidades`);
-  content = content.replace(/\+25 cidades/g, `+${outrasCidadesCount} cidades`);
+  content = content.replace(new RegExp(`${escapeRegExp(coverageHeader)}[\\s\\S]*?(?=\\n## |$)`), newCoverageSection);
+  content = content.replace(/mais de \d+ cidades/g, `mais de ${outrasCidadesCount} cidades`);
+  content = content.replace(/\+\d+ cidades/g, `+${outrasCidadesCount} cidades`);
 
   fs.writeFileSync(indexMdPath, content, 'utf8');
   console.log('Atualizado: index.md com cobertura e links das cidades.');

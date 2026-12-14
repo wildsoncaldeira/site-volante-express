@@ -119,13 +119,11 @@ renderGaleria();
     {n:'Santa Luzia',   r:'Grande BH',          c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.7700,lo:-43.8514},
     {n:'Betim',         r:'Grande BH',          c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9680,lo:-44.1986},
     {n:'Sabará',        r:'Grande BH',          c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.8864,lo:-43.8056},
-    {n:'Sete Lagoas',   r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.4658,lo:-44.2469},
-    {n:'Pedro Leopoldo',r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.6189,lo:-44.0439},
-    {n:'Matozinhos',    r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.5561,lo:-44.0814},
-    {n:'Lagoa Santa',   r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.6289,lo:-43.8972},
-    {n:'Paraopeba',     r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.2681,lo:-44.4044},
-    {n:'Vespasiano',    r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-19.6875,lo:-43.9240},
-    {n:'Curvelo',       r:'Central e Vetor Norte',c:'#4a74b4',rb:'#eff6ff',rt:'#1e40af',la:-18.7556,lo:-44.4317},
+    {n:'Sete Lagoas',   r:'Grande BH',c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.4658,lo:-44.2469},
+    {n:'Pedro Leopoldo',r:'Grande BH',c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.6189,lo:-44.0439},
+    {n:'Matozinhos',    r:'Grande BH',c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.5561,lo:-44.0814},
+    {n:'Lagoa Santa',   r:'Grande BH',c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.6289,lo:-43.8972},
+    {n:'Vespasiano',    r:'Grande BH',c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.6875,lo:-43.9240},
     {n:'Divinópolis',           r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-20.1389,lo:-44.8839},
     {n:'Itaúna',                r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-20.0739,lo:-44.5753},
     {n:'Pará de Minas',         r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-19.8608,lo:-44.6097},
@@ -140,7 +138,16 @@ renderGaleria();
     {n:'Oliveira',              r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-20.6964,lo:-44.8269},
     {n:'Itapecerica',           r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-20.4731,lo:-45.1256},
     {n:'Carmo da Mata',         r:'Centro-Oeste',c:'#93c5fd',rb:'#eff6ff',rt:'#1e40af',la:-20.5564,lo:-44.8711},
-    {n:'Conselheiro Lafaiete',  r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.6606,lo:-43.7853}
+    {n:'Conselheiro Lafaiete',  r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.6606,lo:-43.7853},
+    {n:'Ibirité',               r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0219,lo:-44.0589},
+    {n:'Sarzedo',               r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0350,lo:-44.1450},
+    {n:'Brumadinho',            r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.1428,lo:-44.2000},
+    {n:'Mateus Leme',           r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9896,lo:-44.4226},
+    {n:'Juatuba',               r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9522,lo:-44.3367},
+    {n:'Rio Acima',             r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0855,lo:-43.7898},
+    {n:'Raposos',               r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9669,lo:-43.8039},
+    {n:'Caeté',                 r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.8800,lo:-43.6697},
+    {n:'Itabirito',             r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.2530,lo:-43.8010}
   ];
 
   function mkI(cor,sz,hl){
@@ -164,8 +171,11 @@ renderGaleria();
     var wSvg='<svg viewBox="0 0 24 24" style="width:16px;height:16px;flex-shrink:0;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.178.584 4.22 1.6 5.98L0 24l6.187-1.573A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.373l-.36-.214-3.724.946.981-3.608-.236-.371A9.818 9.818 0 1112 21.818z"/></svg>';
     var M={};
     C.forEach(function(c){
-      var wa='https://wa.me/5531996294103?text='+encodeURIComponent('Olá! Quero agendar meu horário em '+c.n+'.');
-      var pop='<div class="pop-inner"><div class="pop-regiao" style="background:'+c.rb+';color:'+c.rt+'">'+c.r+'</div><div class="pop-cidade">'+c.n+'</div><a class="pop-btn" href="'+wa+'" target="_blank">'+wSvg+'Agendar em '+c.n+'</a></div>';
+      var msg=c.eb?'Olá! Tenho interesse no atendimento em '+c.n+' (em breve).':'Olá! Quero agendar meu horário em '+c.n+'.';
+      var wa='https://wa.me/5531996294103?text='+encodeURIComponent(msg);
+      var regLabel=c.eb?(c.r+' · Em breve'):c.r;
+      var btnLabel=c.eb?('Tenho interesse em '+c.n):('Agendar em '+c.n);
+      var pop='<div class="pop-inner"><div class="pop-regiao" style="background:'+c.rb+';color:'+c.rt+'">'+regLabel+'</div><div class="pop-cidade">'+c.n+'</div><a class="pop-btn" href="'+wa+'" target="_blank">'+wSvg+btnLabel+'</a></div>';
       var mk=L.marker([c.la,c.lo],{icon:mkI(c.c,S,false)}).bindPopup(L.popup({closeButton:false,maxWidth:240}).setContent(pop)).addTo(map);
       M[c.n]={marker:mk,cor:c.c};
     });
