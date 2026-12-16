@@ -141,13 +141,11 @@ renderGaleria();
     {n:'Conselheiro Lafaiete',  r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.6606,lo:-43.7853},
     {n:'Ibirité',               r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0219,lo:-44.0589},
     {n:'Sarzedo',               r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0350,lo:-44.1450},
-    {n:'Brumadinho',            r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.1428,lo:-44.2000},
-    {n:'Mateus Leme',           r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9896,lo:-44.4226},
-    {n:'Juatuba',               r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9522,lo:-44.3367},
-    {n:'Rio Acima',             r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0855,lo:-43.7898},
-    {n:'Raposos',               r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9669,lo:-43.8039},
-    {n:'Caeté',                 r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.8800,lo:-43.6697},
-    {n:'Itabirito',             r:'Grande BH',   eb:true,c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.2530,lo:-43.8010}
+    {n:'Brumadinho',            r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.1428,lo:-44.2000},
+    {n:'Caeté',                 r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.8800,lo:-43.6697},
+    {n:'Igarapé',               r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.0707,lo:-44.2994},
+    {n:'Itabirito',             r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-20.2530,lo:-43.8010},
+    {n:'Mateus Leme',           r:'Grande BH',   c:'#e8c430',rb:'#fefce8',rt:'#92400e',la:-19.9896,lo:-44.4226}
   ];
 
   function mkI(cor,sz,hl){

@@ -7,8 +7,8 @@
 ## 📍 Local de Atendimento e Frequência em Nova Lima
 - **Cidade**: Nova Lima - MG
 - **Frequência de Atendimento**: 2x por mês em ponto credenciado (Sob agendamento)
-- **Ponto de Apoio Credenciado**: Av. Ribeirão Cardoso (próx. da Rodoviária e do SENAI)
-- **Endereço**: Av. Ribeirão Cardoso
+- **Ponto de Apoio Credenciado**: Estacionamento do Mart Minas
+- **Endereço**: Rodovia José Francisco da Silva, KM 24, nº 250 - Chácara Bom Retiro
 - **Como Funciona**: Atendimento com hora marcada via WhatsApp para garantir atendimento individual de 45 minutos sem filas.
 
 ---

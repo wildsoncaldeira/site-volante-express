@@ -159,17 +159,8 @@ function generateCityHtml(cidade, index) {
   const outrasCidadesRegiaoHtml = cidadesDaMesmaRegiao.map(c => `
             <a href="/revestimento-de-volante-${c.slug}" class="cidade-tag" data-cidade="${c.nome}" data-cor="${corRegiao}" data-text="#0a1628" title="Ver atendimento em ${c.nome}">${c.nome}</a>`).join('');
 
-  // Footer - 3 colunas unificadas (Grande BH + Em breve; Centro-Oeste; Pouso Alegre e Região Em breve)
+  // Footer - 3 colunas unificadas (Grande BH; Centro-Oeste; Pouso Alegre e Região Em breve)
   const grandeBhFooterCidades = regioes['Grande BH'];
-  const grandeBhEmBreve = [
-    'Brumadinho',
-    'Mateus Leme',
-    'Juatuba',
-    'Rio Acima',
-    'Raposos',
-    'Caeté',
-    'Itabirito'
-  ];
   const pousoAlegreEmBreve = [
     'Pouso Alegre',
     'Congonhal',
@@ -198,7 +189,6 @@ function generateCityHtml(cidade, index) {
           <h4>Grande Belo Horizonte</h4>
           <ul>
             ${grandeBhFooterCidades.map(c => `<li><a href="/revestimento-de-volante-${c.slug}">${c.nome}</a></li>`).join('')}
-            ${grandeBhEmBreve.map(nome => `<li class="footer-cidade-breve">${nome} <span class="footer-breve-badge">Em breve</span></li>`).join('')}
           </ul>
         </div>
         <div class="footer-regiao-col">
@@ -819,7 +809,7 @@ ${vizinhasHtml ? `
 <script>
 window.__CURRENT_CITY__ = "${cidade.nome}";
 </script>
-<script src="/js/main.js?v=3.4"></script>
+<script src="/js/main.js?v=3.5"></script>
 </body>
 </html>`;
 }

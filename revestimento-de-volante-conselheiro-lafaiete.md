@@ -37,7 +37,7 @@ Para consultar as datas disponíveis e reservar o seu horário em Conselheiro La
 ---
 
 ## 🗺️ Cidades Vizinhas Atendidas
-- [Revestimento de Volante em Nova Lima](https://volanteexpress.com.br/revestimento-de-volante-nova-lima) — 2x por mês em ponto credenciado (Av. Ribeirão Cardoso (próx. da Rodoviária e do SENAI))
+- [Revestimento de Volante em Nova Lima](https://volanteexpress.com.br/revestimento-de-volante-nova-lima) — 2x por mês em ponto credenciado (Estacionamento do Mart Minas)
 - [Revestimento de Volante em Belo Horizonte](https://volanteexpress.com.br/revestimento-de-volante-belo-horizonte) — Atendimento diário na sede e sob agendamento (Arredores do Supernosso Cidade Nova)
 - [Revestimento de Volante em Betim](https://volanteexpress.com.br/revestimento-de-volante-betim) — 2x por mês em ponto credenciado (Ponto credenciado)
 - [Revestimento de Volante em Sabará](https://volanteexpress.com.br/revestimento-de-volante-sabara) — 2x por mês em ponto credenciado (Ponto credenciado)

@@ -41,7 +41,7 @@ Para consultar as datas disponíveis e reservar o seu horário em Betim:
 - [Revestimento de Volante em Belo Horizonte](https://volanteexpress.com.br/revestimento-de-volante-belo-horizonte) — Atendimento diário na sede e sob agendamento (Arredores do Supernosso Cidade Nova)
 - [Revestimento de Volante em Pará de Minas](https://volanteexpress.com.br/revestimento-de-volante-para-de-minas) — 2x por mês em ponto credenciado (Praça Frei Concórdio (estacionamento em frente ao Fernando Otávio))
 - [Revestimento de Volante em Itaúna](https://volanteexpress.com.br/revestimento-de-volante-itauna) — 2x por mês em ponto credenciado (Estacionamento da Rodoviária de Itaúna)
-- [Revestimento de Volante em Nova Lima](https://volanteexpress.com.br/revestimento-de-volante-nova-lima) — 2x por mês em ponto credenciado (Av. Ribeirão Cardoso (próx. da Rodoviária e do SENAI))
+- [Revestimento de Volante em Nova Lima](https://volanteexpress.com.br/revestimento-de-volante-nova-lima) — 2x por mês em ponto credenciado (Estacionamento do Mart Minas)
 
 ---
 
